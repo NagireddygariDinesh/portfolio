@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hi, Myself N. Dinesh And I'm a DevOps & Cloud Engineer</title>
+    <!-- Use Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use the Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            transition: background-color 0.5s ease;
+        }
+        .bg-gradient-hero {
+            background-color: #0f172a;
+            background-image: linear-gradient(180deg, rgba(15, 23, 42, 1) 0%, rgba(15, 23, 42, 0.8) 100%), url('https://placehold.co/1920x1080/0f172a/FFFFFF?text=');
+            background-blend-mode: multiply;
+            background-size: cover;
+            background-position: center;
+        }
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(8px);
+            z-index: 1000;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .modal-overlay.open {
+            display: flex;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Navigation Bar -->
+    <nav class="bg-gray-800 bg-opacity-75 sticky top-0 z-50 backdrop-blur-md">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-start md:justify-between h-auto md:h-16 py-4 md:py-0">
+                <a href="#home" class="text-2xl font-bold text-indigo-400 mb-4 md:mb-0">Portfolio</a>
+                <div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-8">
+                    <a href="#home" class="text-gray-300 hover:text-indigo-400 transition-colors">Home</a>
+                    <a href="#about" class="text-gray-300 hover:text-indigo-400 transition-colors">About</a>
+                    <a href="#skills" class="text-gray-300 hover:text-indigo-400 transition-colors">Skills</a>
+                    <a href="#education" class="text-gray-300 hover:text-indigo-400 transition-colors">Education</a>
+                    <a href="#internships" class="text-gray-300 hover:text-indigo-400 transition-colors">Internships</a>
+                    <a href="#projects" class="text-gray-300 hover:text-indigo-400 transition-colors">Projects</a>
+                    <a href="#contact" class="text-gray-300 hover:text-indigo-400 transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section (Hero) -->
+    <header id="home" class="bg-gradient-hero py-20 px-4 sm:px-6 lg:px-8 text-center text-gray-100">
+        <div class="container mx-auto max-w-4xl">
+            <!-- Flex container for image and text -->
+            <div class="flex flex-col sm:flex-row items-center justify-center mb-4 space-y-4 sm:space-y-0 sm:space-x-8">
+                <div>
+                    <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight">N. Dinesh</h1>
+                    <p class="text-xl sm:text-3xl font-light text-indigo-300">I'm a DevOps & Cloud Engineer</p>
+                </div>
+                <img src="WhatsApp Image 2025-08-19 at 6.48.32 PM.jpeg" alt="N. Dinesh" class="w-32 h-32 sm:w-40 sm:h-40 rounded-full border-4 border-indigo-500 shadow-xl object-cover">
+            </div>
+            <p class="text-lg sm:text-xl font-light max-w-2xl mx-auto mb-10">
+                I am a passionate and dedicated DevOps & Cloud Engineer
+            </p>
+            <a href="Dineshresume.pdf" target="_blank" class="inline-block bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-3 px-8 rounded-full transition-colors shadow-lg hover:shadow-xl">Download Resume</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    
+        <!-- About Section -->
+        <section id="about" class="mb-20">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-indigo-400 mb-6">About Me</h2>
+            <div class="bg-gray-800 p-6 sm:p-8 rounded-lg shadow-2xl transition-all duration-300 hover:shadow-indigo-500/30 hover:scale-[1.01] hover:-translate-y-1 max-w-2xl mx-auto">
+                <p class="text-lg text-gray-300 leading-relaxed">
+                    I am a passionate and dedicated DevOps & Cloud Engineer with hands-on experience in building robust CI/CD pipelines and managing cloud infrastructure on AWS. My background includes a solid understanding of Linux, Docker, Kubernetes, and various automation tools. I am a quick learner and an adaptable team player, eager to contribute to innovative projects in a dynamic work environment.
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="mb-20">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-indigo-400 mb-6">Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+                <div class="bg-gray-800 p-6 rounded-lg shadow-2xl transition-all duration-300 hover:shadow-indigo-500/30 hover:scale-[1.01] hover:-translate-y-1">
+                    <h3 class="text-2xl font-semibold text-gray-100 mb-4">Technical Skills</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-300">
+                        <li><strong>Programming Languages:</strong> Shell scripting, YAML</li>
+                        <li><strong>DevOps Tools:</strong> Linux, Git, GitHub, Docker, GitHub Actions, Terraform, Ansible, Kubernetes, Jenkins, Sonarqube, Maven, Bit Bucket, Tomcat9</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800 p-6 rounded-lg shadow-2xl transition-all duration-300 hover:shadow-indigo-500/30 hover:scale-[1.01] hover:-translate-y-1">
+                    <h3 class="text-2xl font-semibold text-gray-100 mb-4">AWS Services</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-300">
+                        <li>AWS IAM, Amazon EC2, AWS Lambda, Amazon VPC, Amazon S3, Amazon RDS, AWS ECS, AWS ECR, AWS CloudWatch, AWS CodeDeploy, AWS CodePipeline, AWS CloudFront</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Education Section -->
+        <section id="education" class="mb-20">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-indigo-400 mb-6">Education</h2>
+            <div class="bg-gray-800 p-6 sm:p-8 rounded-lg shadow-2xl transition-all duration-300 hover:shadow-indigo-500/30 hover:scale-[1.01] hover:-translate-y-1 max-w-xl mx-auto">
+                <ul class="list-disc list-inside space-y-1 text-gray-300">
+                    <li><strong>Jawaharlal Nehru Technological University:</strong> B.Tech in Computer Science & Engineering (CGPA: 8.0/10)</li>
+                    <li><strong>Mother Teresa Junior College:</strong> MPC (CGPA: 6.0/10)</li>
+                    <li><strong>Madhu Vidyanikethan High School:</strong> SSC (CGPA: 8.8/10)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Internships Section -->
+        <section id="internships" class="mb-20">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-indigo-400 mb-6">Internships</h2>
+            <div class="bg-gray-800 p-6 sm:p-8 rounded-lg shadow-2xl transition-all duration-300 hover:shadow-indigo-500/30 hover:scale-[1.01] hover:-translate-y-1 max-w-xl mx-auto">
+                <ul class="list-disc list-inside space-y-1 text-gray-300">
+                    <li><strong>DevOps & Cloud Implementation:</strong> DATA VALLEY IT SOLUTIONS</li>
+                    <li><strong>AWS DevOps:</strong> SUN SQUARE TECHNOLOGIES</li>
+                    <li><strong>Cloud Computing:</strong> IIT (KHARAGPUR), NPTEL Online Certification</li>
+                    <li><strong>Generative AI Model:</strong> NXT WAVE</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="mb-20">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-indigo-400 mb-6">Projects</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Project 1: AWS 3-Tier Architecture -->
+                <div class="bg-gray-800 rounded-lg shadow-2xl p-6 transition-all duration-300 hover:shadow-indigo-500/30 hover:scale-[1.01] hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-100 mb-2">AWS 3-Tier Architecture</h3>
+                        <p class="text-gray-400 mb-4">Designed and implemented a highly scalable and fault-tolerant 3-tier web application architecture on AWS, consisting of presentation, application, and database tiers.</p>
+                    </div>
+                    <a href="project 4.pdf" download="" class="mt-4 inline-block w-full bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-2 px-4 rounded-full transition-colors text-center">
+    view project
+</a>
+
+                </div>
+                <!-- Project 2: Deploying a Java Web App on AWS with Terraform -->
+                <div class="bg-gray-800 rounded-lg shadow-2xl p-6 transition-all duration-300 hover:shadow-indigo-500/30 hover:scale-[1.01] hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-100 mb-2">Java Web App Deployment with Terraform</h3>
+                        <p class="text-gray-400 mb-4">Automated the deployment of a Java web application to AWS using Terraform, demonstrating infrastructure as code principles for efficient and repeatable deployments.</p>
+                    </div>
+                    <a href="poject3.pdf" download="" class="mt-4 inline-block w-full bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-2 px-4 rounded-full transition-colors text-center">
+    view project
+</a>
+                </div>
+                <!-- Project 3: AWS VPC with Ansible -->
+                <div class="bg-gray-800 rounded-lg shadow-2xl p-6 transition-all duration-300 hover:shadow-indigo-500/30 hover:scale-[1.01] hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-100 mb-2">AWS VPC with Ansible</h3>
+                        <p class="text-gray-400 mb-4">Created a secure and customized Virtual Private Cloud (VPC) on AWS using Ansible, showcasing configuration management and automation skills.</p>
+                    </div>
+                    <a href="project 5.pdf" download="" class="mt-4 inline-block w-full bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-2 px-4 rounded-full transition-colors text-center">
+    view project
+</a>
+                </div>
+                <!-- Project 4: Continuous Delivery on AWS -->
+                <div class="bg-gray-800 rounded-lg shadow-2xl p-6 transition-all duration-300 hover:shadow-indigo-500/30 hover:scale-[1.01] hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-100 mb-2">Continuous Delivery on AWS</h3>
+                        <p class="text-gray-400 mb-4">Developed and managed a CI/CD pipeline on AWS using CodePipeline, CodeBuild, and SonarCloud for continuous integration and automated delivery of software.</p>
+                    </div>
+                    <a href="project6.pdf" download="" class="mt-4 inline-block w-full bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-2 px-4 rounded-full transition-colors text-center">
+    view project
+</a>
+                </div>
+                <!-- Project 5: How to Deploy a Website on AWS Amplify -->
+                <div class="bg-gray-800 rounded-lg shadow-2xl p-6 transition-all duration-300 hover:shadow-indigo-500/30 hover:scale-[1.01] hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-100 mb-2">Deploy a Website on AWS Amplify</h3>
+                        <p class="text-gray-400 mb-4">Walked through the process of deploying a website on AWS Amplify, covering prerequisites like Git and GitHub and a step-by-step guide from a repository connection to a live website.</p>
+                    </div>
+                    <a href="deploy a website on aws amplify.pdf" download="" class="mt-4 inline-block w-full bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-2 px-4 rounded-full transition-colors text-center">
+    view project
+</a>
+                </div>
+                <!-- Project 6: How to Deploy WordPress on Docker -->
+                <div class="bg-gray-800 rounded-lg shadow-2xl p-6 transition-all duration-300 hover:shadow-indigo-500/30 hover:scale-[1.01] hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-100 mb-2">Deploy WordPress on Docker</h3>
+                        <p class="text-gray-400 mb-4">A fun and educational project demonstrating how to containerize and deploy a WordPress application using Docker, from understanding Docker concepts to running the container.</p>
+                    </div>
+                    <a href="deploy of website on docker.pdf" download="" class="view-project-btn mt-4 inline-block w-full bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-2 px-4 rounded-full transition-colors" data-project-id="wordpress-docker">View Project</a>
+                </div>
+            </div>
+
+            <!-- Gemini API Integration: Project Idea Generator -->
+            <div class="mt-12 text-center">
+                <button id="generateProjectBtn" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-transform transform hover:scale-105">
+                    Generate a New Project Idea ✨
+                </button>
+                <div id="projectIdeaContainer" class="mt-8">
+                    <div id="loadingIndicator" class="hidden text-indigo-400 text-lg">
+                        Generating...
+                    </div>
+                    <div id="projectIdea" class="bg-gray-800 p-6 rounded-lg shadow-xl text-left hidden">
+                        <h3 class="text-xl font-semibold text-gray-100 mb-4">Here's a fresh idea for you :
+                          Dockerized AI Log Analysis on AWS with Jenkins</h3>
+                        <p id="ideaText" class="text-gray-300 leading-relaxed"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Soft Skills section -->
+        <section id="soft-skills" class="mb-20">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-indigo-400 mb-6">Soft Skills</h2>
+            <div class="bg-gray-800 p-6 rounded-lg shadow-2xl transition-all duration-300 hover:shadow-indigo-500/30 hover:scale-[1.01] hover:-translate-y-1 max-w-xl mx-auto">
+                <ul class="list-disc list-inside space-y-2 text-gray-300">
+                    <li><strong>Communication skills:</strong> Ability to convey ideas clearly and effectively</li>
+                    <li><strong>Problem-solving:</strong> Thinking critically to identify and resolve issues</li>
+                    <li><strong>Time-management:</strong> Prioritizing tasks to meet deadlines efficiently</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="mb-16">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-indigo-400 mb-6">Contact</h2>
+            <div class="bg-gray-800 p-6 rounded-lg shadow-2xl transition-all duration-300 hover:shadow-indigo-500/30 hover:scale-[1.01] hover:-translate-y-1 max-w-2xl mx-auto flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-8">
+                <div class="flex items-center space-x-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-indigo-400" fill="currentColor" viewBox="0 0 24 24"><path d="M2.003 5.884l8.997 3.212 8.998-3.212h-17.995zm-.003 12.116h20v-9.72l-10 3.572-10-3.571v9.719zm-.003-14c-.958 0-1.997 1.056-1.997 2.115v11.77c0 .95.845 2.115 1.997 2.115h19.996c1.152 0 2.004-1.165 2.004-2.115v-11.77c0-1.059-1.04-2.115-2.004-2.115h-19.996z"/></svg>
+                    <span class="text-gray-300">dineshdineshreddy7043@gmail.com</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-indigo-400" fill="currentColor" viewBox="0 0 24 24"><path d="M20 22.052l-2-2.002c3.553-4.015 3.391-10.222-.656-14.288-4.048-4.066-10.372-4.224-14.289-.656l-2-2.002c-4.666-4.666-12 1.487-12 12s-4.666-4.667 0-12c4.666-4.667 12 1.488 12 12v.002l-2-2.002-1.996 2.004 5.992 5.992 6.002-6.004-1.996-1.996z"/></svg>
+                    <span class="text-gray-300">+91 6301807928</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-center py-6">
+        <p class="text-gray-500 text-sm">&copy; 2024 N. Dinesh. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div id="projectModal" class="modal-overlay">
+        <div class="bg-gray-800 p-6 sm:p-8 rounded-lg shadow-2xl relative max-w-3xl w-11/12 max-h-5/6 overflow-y-auto">
+            <button id="closeModalBtn" class="absolute top-4 right-4 text-gray-400 hover:text-white transition-colors text-2xl font-bold">&times;</button>
+            <h2 id="modalTitle" class="text-3xl sm:text-4xl font-bold text-indigo-400 mb-4"></h2>
+            <div id="modalContent" class="text-gray-300 leading-relaxed space-y-4">
+                <!-- Project details will be injected here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+<script>
+    // Define project data
+    const projects = {
+        'aws-3tier': {
+            title: 'AWS 3-Tier Architecture',
+            description: `
+                This project focuses on designing and implementing a highly scalable and fault-tolerant 3-tier web application architecture on AWS. It demonstrates expertise in creating a secure and robust infrastructure.
+                <br><br>The architecture consists of three main tiers:
+                <br>1. **Presentation Tier:** Handles front-end web requests using web servers and load balancers.
+                <br>2. **Application Tier:** Processes user requests and communicates with the database.
+                <br>3. **Database Tier:** Manages data storage and retrieval.
+            `,
+            images: [
+                'https://placehold.co/600x400/1e293b/a5b4fc?text=3-Tier+Architecture+Diagram',
+                'https://placehold.co/600x400/1e293b/a5b4fc?text=AWS+Services+Diagram'
+            ]
+        },
+        'java-terraform': {
+            title: 'Java Web App Deployment with Terraform',
+            description: `
+                This project showcases the automation of a Java web application deployment to AWS using **Terraform**, demonstrating infrastructure as code principles.
+                <br><br>Key steps involved:
+                <br>• Setting up an S3 backend for Terraform state management.
+                <br>• Creating a Jenkins CI/CD pipeline.
+                <br>• Provisioning AWS resources like VPC, subnets, and security groups.
+                <br>• Deploying the web application to Elastic Beanstalk.
+                <br>• This project ensures efficient, repeatable, and automated deployments.
+            `,
+            images: [
+                'https://placehold.co/600x400/1e293b/a5b4fc?text=Terraform+Script+Example',
+                'https://placehold.co/600x400/1e293b/a5b4fc?text=Jenkins+CI%2FCD+Pipeline+UI'
+            ]
+        },
+        'aws-vpc-ansible': {
+            title: 'AWS VPC with Ansible',
+            description: `
+                In this project, a secure and customized Virtual Private Cloud (VPC) was created on AWS using **Ansible**. It highlights configuration management and automation skills.
+                <br><br>The process included:
+                <br>• Automating the creation of a VPC, subnets, and internet gateways.
+                <br>• Configuring security groups and NACLs for network security.
+                <br>• Provisioning a Bastion Host for secure access to private instances.
+                <br>• This project provides a fully automated and secure network setup, ready for application deployment.
+            `,
+            images: [
+                'https://placehold.co/600x400/1e293b/a5b4fc?text=Ansible+Playbook+Snippet',
+                'https://placehold.co/600x400/1e293b/a5b4fc?text=VPC+Architecture+Diagram'
+            ]
+        },
+        'cd-on-aws': {
+            title: 'Continuous Delivery on AWS',
+            description: `
+                Developed and managed a robust CI/CD pipeline on AWS using a suite of services, including **CodePipeline**, **CodeBuild**, and **SonarCloud**.
+                <br><br>The pipeline automates every step of the software delivery process, from code commit to deployment. This includes:
+                <br>• Automated code analysis with SonarCloud.
+                <br>• Building and storing artifacts in S3.
+                <br>• Automated testing and deployment.
+                <br>• This project ensures continuous integration and automated delivery, leading to faster and more reliable releases.
+            `,
+            images: [
+                'https://placehold.co/600x400/1e293b/a5b4fc?text=CodePipeline+Flow+Diagram',
+                'https://placehold.co/600x400/1e293b/a5b4fc?text=SonarCloud+Code+Analysis+Screenshot'
+            ]
+        },
+        'aws-amplify': {
+            title: 'Deploy a Website on AWS Amplify',
+            description: `
+                This project provides a comprehensive guide on deploying a static website using **AWS Amplify**. It covers the entire process from connecting a GitHub repository to a live, secure website.
+                <br><br>The key steps of the project are:
+                <br>• Setting up the project prerequisites, including a GitHub account and AWS account.
+                <br>• Connecting the repository to AWS Amplify.
+                <br>• Configuring build settings and environment variables.
+                <br>• The project highlights the ease of use and the power of AWS Amplify for web application hosting and continuous deployment.
+            `,
+            images: [
+                'https://placehold.co/600x400/1e293b/a5b4fc?text=Amplify+Console+Screenshot',
+                'https://placehold.co/600x400/1e293b/a5b4fc?text=Deployment+Success+Message'
+            ]
+        },
+        'wordpress-docker': {
+            title: 'Deploy WordPress on Docker',
+            description: `
+                A hands-on project that simplifies the deployment of a WordPress website using **Docker**. This project demystifies containerization concepts and demonstrates the practicality of Docker for web applications.
+                <br><br>The key highlights include:
+                <br>• A fun, step-by-step explanation of Docker, Docker Hub, images, and containers.
+                <br>• Using simple Docker commands to run a WordPress image.
+                <br>• Port mapping to make the website accessible on the host machine.
+                <br>• The project showcases skills in containerization and application deployment.
+            `,
+            images: [
+                'https://placehold.co/600x400/1e293b/a5b4fc?text=Docker+Command+Line',
+                'https://placehold.co/600x400/1e293b/a5b4fc?text=WordPress+Setup+Screen'
+            ]
+        }
+    };
+
+    // Get modal elements
+    const projectModal = document.getElementById('projectModal');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalContent = document.getElementById('modalContent');
+    
+    // Get all "View Project" buttons
+    const viewProjectBtns = document.querySelectorAll('.view-project-btn');
+
+    // Function to show the modal
+    const showModal = (projectId) => {
+        const projectData = projects[projectId];
+        if (projectData) {
+            modalTitle.textContent = projectData.title;
+            modalContent.innerHTML = projectData.description;
+
+            // Add images if they exist
+            if (projectData.images && projectData.images.length > 0) {
+                const imagesContainer = document.createElement('div');
+                imagesContainer.className = 'grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8';
+                projectData.images.forEach(imgSrc => {
+                    const img = document.createElement('img');
+                    img.src = imgSrc;
+                    img.className = 'w-full h-auto rounded-lg shadow-md';
+                    img.alt = `Image for ${projectData.title}`;
+                    imagesContainer.appendChild(img);
+                });
+                modalContent.appendChild(imagesContainer);
+            }
+
+            projectModal.classList.add('open');
+            document.body.classList.add('overflow-hidden');
+        }
+    };
+
+    // Function to hide the modal
+    const hideModal = () => {
+        projectModal.classList.remove('open');
+        document.body.classList.remove('overflow-hidden');
+    };
+
+    // Add event listeners to all view buttons
+    viewProjectBtns.forEach(button => {
+        button.addEventListener('click', (event) => {
+            const projectId = event.target.dataset.projectId;
+            showModal(projectId);
+        });
+    });
+
+    // Add event listener to the close button
+    closeModalBtn.addEventListener('click', hideModal);
+
+    // Close the modal when clicking outside of it
+    projectModal.addEventListener('click', (event) => {
+        if (event.target === projectModal) {
+            hideModal();
+        }
+    });
+
+    document.getElementById('generateProjectBtn').addEventListener('click', async () => {
+        const generateProjectBtn = document.getElementById('generateProjectBtn');
+        const loadingIndicator = document.getElementById('loadingIndicator');
+        const projectIdeaContainer = document.getElementById('projectIdeaContainer');
+        const projectIdeaDiv = document.getElementById('projectIdea');
+        const ideaText = document.getElementById('ideaText');
+
+        generateProjectBtn.disabled = true;
+        generateProjectBtn.innerText = 'Generating...';
+        loadingIndicator.classList.remove('hidden');
+        projectIdeaDiv.classList.add('hidden');
+        ideaText.innerHTML = '';
+
+        const userPrompt = "Generate a detailed and unique project idea for a DevOps and Cloud Engineer. The project should be challenging and showcase skills in AWS, CI/CD, and infrastructure as code using Terraform. Do not include a title.";
+        const apiKey = "";
+        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+        const payload = {
+            contents: [{ parts: [{ text: userPrompt }] }],
+            tools: [{ "google_search": {} }],
+        };
+
+        try {
+            const response = await fetch(apiUrl, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            });
+
+            if (!response.ok) {
+                throw new Error(`API call failed with status: ${response.status}`);
+            }
+
+            const result = await response.json();
+            const text = result?.candidates?.[0]?.content?.parts?.[0]?.text || "Failed to generate a project idea. Please try again.";
+            
+            ideaText.innerHTML = text.replace(/\n/g, '<br><br>');
+            projectIdeaDiv.classList.remove('hidden');
+
+        } catch (error) {
+            console.error('Error generating project idea:', error);
+            ideaText.innerText = "An error occurred while generating the project idea. Please check the console for details.";
+            projectIdeaDiv.classList.remove('hidden');
+        } finally {
+            generateProjectBtn.disabled = false;
+            generateProjectBtn.innerHTML = 'Generate a New Project Idea ✨';
+            loadingIndicator.classList.add('hidden');
+        }
+    });
+</script>
+
+</body>
+</html>
